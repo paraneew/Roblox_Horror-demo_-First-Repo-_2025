@@ -14,6 +14,7 @@ First Roblox game I've ever done as Highschool student
         Left Ctrl for sprinting
 # Skill used in this project :
   ##  Lua
+      | **How to use UGI scripts
       | **In progress
   ##  Modeling:
         All the model within this game is completely made in Roblox Studio itself.
